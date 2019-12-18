@@ -113,7 +113,7 @@ g_yimInstance.sendTextMessage(strRecvID, chatType, strContent);
 ```
 
 - string `strRecvID`: 接收者 ID（用户 ID 或者群 ID）
-- int `chatType`: 聊天类型，群聊/私聊
+- int `chatType`: 聊天类型，1为私聊；2为群聊
 - string `strContent`: 聊天内容，可以用 json 格式来扩展消息内容
 
 返回：消息 ID，与消息状态回调接口的 strMessageID 对应<br />备注：这是一个异步操作，操作结果会通过回调接口返回，onSendMessageStatus
