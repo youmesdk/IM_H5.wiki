@@ -21,7 +21,7 @@
   - `dirtyWordsArray`:  脏字过滤数组，如['色情', '赌博']
   - `appKey`:           用户游戏产品区别于其它游戏产品的标识，按照上面集成 SDK 的步骤获取
   - `eventCallback`:    相关事件回调接口对象，如：{onLogin:_loginCallback, onLogout:_logoutCallback}
-- 代码示例与详细说明: [初始化SDK](https://www.yuque.com/yl640g/rd8ana/ugbcly#ea1bf992)
+- 代码示例与详细说明: [初始化SDK](https://github.com/youmesdk/IM_H5/wiki/IM-SDK-for-HTML5-%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95#%E5%88%9D%E5%A7%8B%E5%8C%96-sdk)
 
 ### 点击进入按钮，调用IM SDK登录接口
 
@@ -37,7 +37,7 @@
     - `message`:  相关信息
     - `data`:  {userid: 同strYouMeID}
 
-代码示例与详细说明：[登录接口](https://www.yuque.com/yl640g/rd8ana/ugbcly#8b971c1a)
+代码示例与详细说明：[登录接口](https://github.com/youmesdk/IM_H5/wiki/IM-SDK-for-HTML5-%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95#1%E7%99%BB%E5%BD%95)
 
 ### 进入各个聊天频道
 
@@ -55,7 +55,7 @@
     - `message`:  相关信息
     - `data`:  {roomid: 同strRoomID}
 
-代码示例与详细说明：[加入聊天室](https://www.yuque.com/yl640g/rd8ana/ugbcly#f9ea4906)
+代码示例与详细说明：[加入聊天室](https://github.com/youmesdk/IM_H5/wiki/IM-SDK-for-HTML5-%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95#1%E5%8A%A0%E5%85%A5%E8%81%8A%E5%A4%A9%E5%AE%A4)
 
 ### 发送文字、表情消息
 
@@ -75,7 +75,7 @@
   - `YIMErrorcodeOC`：错误码，详细描述见错误码定义
   - `strMessageID`: 消息ID
 
-代码示例与详细说明：[发送文本消息](https://www.yuque.com/yl640g/rd8ana/ugbcly#dbf4a299)
+代码示例与详细说明：[发送文本消息](https://github.com/youmesdk/IM_H5/wiki/IM-SDK-for-HTML5-%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95#1%E5%8F%91%E9%80%81%E6%96%87%E6%9C%AC%E6%B6%88%E6%81%AF)
 
 > 拓展功能： 发送消息时，可以将玩家头像、昵称、角色等级、vip等级等要素打包成json格式发送。
 
@@ -120,7 +120,7 @@ function(YIMErrorcodeOC, ret){
 
 - `message`:  接收到语音消息的完整结构体，方便回调时消息对应
 
-代码示例与详细说明: [发送语音消息](https://www.yuque.com/yl640g/rd8ana/ugbcly#0496f851)
+代码示例与详细说明: [发送语音消息](https://github.com/youmesdk/IM_H5/wiki/IM-SDK-for-HTML5-%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95#2%E5%8F%91%E9%80%81%E8%AF%AD%E9%9F%B3%E6%B6%88%E6%81%AF)
 
 ## 接收消息
 
@@ -137,7 +137,7 @@ function(YIMErrorcodeOC, ret){
   - `chatType`:        聊天类型，群聊/私聊
   - `strVoiceID`:      语音消息VoiceID
 
-代码示例与详细说明：[接收消息](https://www.yuque.com/yl640g/rd8ana/ugbcly#30d332b6)
+代码示例与详细说明：[接收消息](https://github.com/youmesdk/IM_H5/wiki/IM-SDK-for-HTML5-%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95#3%E6%8E%A5%E6%94%B6%E6%B6%88%E6%81%AF)
 
 ### 接收语音消息并播放
 
